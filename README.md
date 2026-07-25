@@ -12,3 +12,11 @@ During this summer, I visited Crete and I wanted to share a picture of this beau
 
 I want to learn how to use Python, R and Git because they are essential tools in modern scientific research. It will help me analyze experimental data and better understand human performance. 
 As a student, I really want to improve my ability to use these tools to develop reproductible and rigorous research methods. I am motivated to learn so I can be autonomous in data analysis and scientific projects. I hope to use these skills in my future academic and professional career.
+
+## My python environment
+
+I configured a Python environment using Miniconda, VS Code and Jupyter Notebook. The following screenshot shows my current Python configuration.
+
+![my python environment]
+(images/pythton_environment.png)
+
