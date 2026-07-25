@@ -19,3 +19,11 @@ I configured a Python environment using Miniconda, VS Code and Jupyter Notebook.
 
 ![my python environment](Images/python_environment.png)
 
+## What I learned
+
+During this assignment, I learned the basics of Git and GitHub including repositories, branches, commits and pushes. 
+I learned how to use GitHub Desktop to manage changes between my local repository and the remote repository on GitHub. 
+I discovered how to use branches to work on a project and how commits help to keep track of modifications. 
+I also learned how to organize a readme file using Markdown syntax and add images to document a project. 
+
+This assignment took me approximately 3 hours to complete. More generally, I spent around 6 hours completing the prerequisites for the Python, R and Git for data analysis course, including software installation and learning the basic workflow.
