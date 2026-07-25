@@ -17,6 +17,5 @@ As a student, I really want to improve my ability to use these tools to develop 
 
 I configured a Python environment using Miniconda, VS Code and Jupyter Notebook. The following screenshot shows my current Python configuration.
 
-![my python environment]
-(images/python_environment.png)
+![my python environment](images/python_environment.png)
 
